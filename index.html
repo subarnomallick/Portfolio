@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Subarno Mallick</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cabinet+Grotesk:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-box">S</span><span class="logo-box">M</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certs">Certs</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certs">Certs</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid container">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <span class="dot-pulse"></span>
+          Available for Internship &amp; Entry-level Roles
+        </div>
+        <h1 class="hero-name">
+          <span class="name-line">SUBARNO</span>
+          <span class="name-line name-accent">MALLICK</span>
+        </h1>
+        <div class="hero-role-ticker">
+          <span id="roleTicker">Cyber Security Student</span>
+        </div>
+        <p class="hero-desc">Building secure, efficient systems with clean code.<br/>MSIT · B.Tech CSE · Kolkata, India.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-main">
+            <span>Explore Work</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="mailto:subarno.mallick.1@gmail.com" class="btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/subarnomallick" target="_blank" class="soc-btn glass">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/subarno-mallick-156a6731b/" target="_blank" class="soc-btn glass">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card-stack">
+          <div class="cstack-back glass"></div>
+          <div class="cstack-mid glass"></div>
+          <div class="cstack-front glass">
+            <div class="csf-head">
+              <div class="csf-avatar">SM</div>
+              <div>
+                <p class="csf-name">Subarno Mallick</p>
+                <p class="csf-role">Cyber Security · B.Tech CSE</p>
+              </div>
+            </div>
+            <div class="csf-divider"></div>
+            <div class="csf-stats">
+              <div class="cstat"><span class="cstat-n">8.65</span><span class="cstat-l">SGPA</span></div>
+              <div class="cstat-sep"></div>
+              <div class="cstat"><span class="cstat-n">250+</span><span class="cstat-l">LeetCode</span></div>
+              <div class="cstat-sep"></div>
+              <div class="cstat"><span class="cstat-n">3+</span><span class="cstat-l">Projects</span></div>
+            </div>
+            <div class="csf-tags">
+              <span class="ctag">C++</span><span class="ctag">MySQL</span>
+              <span class="ctag">Docker</span><span class="ctag">Linux</span><span class="ctag">Wireshark</span><span class="ctag">Python</span><span class="ctag">Figma</span><span class="ctag">Xampp</span><span class="ctag">HTML</span><span class="ctag">CSS</span><span class="ctag">JavaScript</span>
+            </div>
+            <div class="csf-foot">
+              <span class="csf-loc">📍 Kolkata, WB</span>
+              <span class="csf-status">Open to Work</span>
+            </div>
+          </div>
+        </div>
+        <div class="fb fb1 glass">🔒 Pen Testing</div>
+        <div class="fb fb2 glass">⚡ 250+ LeetCode</div>
+        <div class="fb fb3 glass">🐋 Docker</div>
+      </div>
+    </div>
+
+    <div class="marquee">
+      <div class="marquee-inner">
+        <span>Cyber Security</span><span class="mx">✦</span>
+        <span>C++</span><span class="mx">✦</span>
+        <span>Docker</span><span class="mx">✦</span>
+        <span>DSA</span><span class="mx">✦</span>
+        <span>Linux</span><span class="mx">✦</span>
+        <span>Web Dev</span><span class="mx">✦</span>
+        <span>Wireshark</span><span class="mx">✦</span>
+        <span>Nmap</span><span class="mx">✦</span>
+        <span>MySQL</span><span class="mx">✦</span>
+        <span>GitHub</span><span class="mx">✦</span>
+        <span>FIGMA</span><span class="mx">✦</span>
+        <span>Java</span><span class="mx">✦</span>
+        <span>Cyber Security</span><span class="mx">✦</span>
+        <span>Python</span><span class="mx">✦</span>
+        <span>Docker</span><span class="mx">✦</span>
+        <span>DSA</span><span class="mx">✦</span>
+        <span>Linux</span><span class="mx">✦</span>
+        <span>Web Dev</span><span class="mx">✦</span>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="sec">
+    <div class="container">
+      <div class="about-grid">
+        <div class="sec-num reveal">01</div>
+        <div class="about-body reveal">
+          <h2 class="sec-title">About Me</h2>
+          <p>Motivated Computer Science student specialising in <strong>Cyber Security</strong> at Meghnad Saha Institute of Technology. I combine a passion for secure, scalable systems with hands-on experience in full-stack web development and containerised deployments.</p>
+          <p>Solving 250+ DSA problems on LeetCode and competing in weekly contests — because strong fundamentals always matter.</p>
+        </div>
+        <div class="about-mcards reveal">
+          <div class="mcard glass">
+            <span class="mcard-icon">🎓</span>
+            <div><p class="mcard-val">8.65 SGPA</p><p class="mcard-key">Current Standing</p></div>
+          </div>
+          <div class="mcard glass">
+            <span class="mcard-icon">📍</span>
+            <div><p class="mcard-val">Kolkata, WB</p><p class="mcard-key">Location</p></div>
+          </div>
+          <div class="mcard glass">
+            <span class="mcard-icon">📅</span>
+            <div><p class="mcard-val">2023 – 2027</p><p class="mcard-key">Graduating</p></div>
+          </div>
+          <div class="mcard glass">
+            <span class="mcard-icon">👨🏻‍🎓</span>
+            <div><p class="mcard-val">Madhyamik -90.28%  HS-90.60%</p><p class="mcard-key">Education</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="sec">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">Technical Skills</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="bento reveal">
+        <div class="b-card b-wide glass">
+          <p class="b-label">Programming Languages</p>
+          <div class="b-pills">
+            <span class="p p-purple">C</span><span class="p p-purple">C++</span>
+            <span class="p p-purple">Python</span><span class="p p-purple">Java</span>
+          </div>
+          <div class="b-ghost">CODE</div>
+        </div>
+        <div class="b-card glass">
+          <p class="b-label">Web Dev</p>
+          <div class="b-pills">
+            <span class="p p-sky">HTML</span><span class="p p-sky">CSS</span><span class="p p-sky">JS</span>
+          </div>
+          <div class="b-ghost">WEB</div>
+        </div>
+        <div class="b-card glass">
+          <p class="b-label">Database</p>
+          <div class="b-pills">
+            <span class="p p-mint">MySQL</span><span class="p p-mint">SQL</span>
+          </div>
+          <div class="b-ghost">DB</div>
+        </div>
+        <div class="b-card glass">
+          <p class="b-label">Tools &amp; Env</p>
+          <div class="b-pills">
+            <span class="p p-amber">Git</span><span class="p p-amber">Docker</span>
+            <span class="p p-amber">VS Code</span><span class="p p-amber">Linux</span>
+          </div>
+          <div class="b-ghost">OPS</div>
+        </div>
+        <div class="b-card b-hot glass">
+          <p class="b-label">Cyber Security</p>
+          <div class="b-pills">
+            <span class="p p-red">Wireshark</span><span class="p p-red">Nmap</span>
+          </div>
+          <div class="b-big-icon">🔐</div>
+        </div>
+        <div class="b-card b-wide glass">
+          <p class="b-label">Core CS</p>
+          <div class="b-pills">
+            <span class="p p-gray">DSA</span><span class="p p-gray">CN</span>
+            <span class="p p-gray">OS</span><span class="p p-gray">DBMS</span><span class="p p-gray">OOP</span>
+          </div>
+          <div class="b-ghost">CS</div>
+        </div>
+      </div>
+      <div class="lc-strip glass reveal">
+        <div class="lc-l">
+          <span class="lc-n">250+</span>
+          <div>
+            <p class="lc-t">LeetCode Problems Solved</p>
+            <p class="lc-s">Regular contestant · Weekly &amp; Biweekly Contests</p>
+          </div>
+        </div>
+        <a href="https://leetcode.com" target="_blank" class="lc-btn">View Profile →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="sec">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">Projects</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="proj-grid">
+        <div class="pcard glass reveal">
+          <div class="pcard-top">
+            <span class="pidx">01</span>
+            <a href="#" class="parrow"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 14L14 4M14 4H7M14 4v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+          </div>
+          <div class="ptechs">
+            <span class="ptech">Figma</span><span class="ptech">API</span><span class="ptech">Netlify</span>
+          </div>
+          <h3 class="pname">Rapid Crisis Response System | UI/UX Design & Deployment</h3>
+          <p class="pdesc">Designed user interface components using Figma to improve usability and workflow.
+            </p>
+          <ul class="pbullets">
+            <li>Assisted in global deployment.</li>
+            <li>Supported integration between design prototypes and the deployed web application.</li>
+          </ul>
+          <div class="pglow pglow-sky"></div>
+        </div>
+        <div class="pcard glass reveal">
+          <div class="pcard-top">
+            <span class="pidx">02</span>
+            <a href="https://github.com/subarnomallick/tic-tac-toe" target="_blank" class="parrow"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 14L14 4M14 4H7M14 4v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+          </div>
+          <div class="ptechs">
+            <span class="ptech">JavaScript</span><span class="ptech">DOM</span><span class="ptech">Game Logic</span>
+          </div>
+          <h3 class="pname">Tic-Tac-Toe Game</h3>
+          <p class="pdesc">Interactive browser game with intelligent win/draw detection and smooth DOM-driven UI updates.</p>
+          <ul class="pbullets">
+            <li>Win &amp; draw detection algorithm</li>
+            <li>Real-time DOM manipulation</li>
+          </ul>
+          <div class="pglow pglow-purple"></div>
+        </div>
+        <div class="pcard pcard-hot glass reveal">
+          <div class="pfeat-tag">★ Featured</div>
+          <div class="pcard-top">
+            <span class="pidx">03</span>
+          </div>
+          <div class="ptechs">
+            <span class="ptech ptech-hot">Docker</span><span class="ptech">Linux</span>
+            <span class="ptech">Blockchain</span><span class="ptech">DevOps</span>
+          </div>
+          <h3 class="pname">Gala Blockchain Node</h3>
+          <p class="pdesc">Deployed and maintained a production Gala Games blockchain node in a fully containerised Docker environment on Linux/Mac.</p>
+          <ul class="pbullets">
+            <li>Container orchestration with volumes &amp; env vars</li>
+            <li>Port configuration &amp; system monitoring</li>
+            <li>Log analysis &amp; uptime management</li>
+          </ul>
+          <div class="pglow pglow-mint"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTS -->
+  <section id="certs" class="sec">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title">Education &amp; Certs</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="ec-grid">
+        <div class="edu-card glass reveal">
+          <div class="edu-year-badge">2023 – 2027</div>
+          <h3 class="edu-title">B.Tech CSE<br/><span>Cyber Security</span></h3>
+          <p class="edu-inst">Meghnad Saha Institute of Technology</p>
+          <div class="edu-scores">
+            <span class="escore">SGPA: 8.65</span>
+            <span class="escore">HS: 90.60%</span>
+            <span class="escore">Madhyamik: 90.28%</span>
+          </div>
+        </div>
+        <div class="certs-stack">
+          <p class="certs-hd">Coursera Certifications</p>
+          <div class="cert-card glass reveal">
+            <div class="cert-lft">
+              <span class="cert-icon">🏅</span>
+              <div>
+                <p class="cert-title">Generative AI in Cybersecurity</p>
+                <p class="cert-org">Coursera</p>
+              </div>
+            </div>
+            <svg class="cert-tick" width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="currentColor" stroke-opacity=".25"/><path d="M7 11l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="cert-card glass reveal">
+            <div class="cert-lft">
+              <span class="cert-icon">🏅</span>
+              <div>
+                <p class="cert-title">Automate Cybersecurity Tasks with Python</p>
+                <p class="cert-org">Google · Coursera</p>
+              </div>
+            </div>
+            <svg class="cert-tick" width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="currentColor" stroke-opacity=".25"/><path d="M7 11l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="cert-card glass reveal">
+            <div class="cert-lft">
+              <span class="cert-icon">🏅</span>
+              <div>
+                <p class="cert-title">Penetration Testing, Threat Hunting &amp; Cryptography</p>
+                <p class="cert-org">Coursera</p>
+              </div>
+            </div>
+            <svg class="cert-tick" width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="currentColor" stroke-opacity=".25"/><path d="M7 11l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="act-bar glass reveal">
+        <span class="act-l">Activities</span>
+        <div class="act-items">
+          <span class="act-item">🏏 MCL Cricket</span>
+          <span class="act-sep">|</span>
+          <span class="act-item">🤖 Robotix Club</span>
+          <span class="act-sep">|</span>
+          <span class="act-item">⚡ Megatronix Club</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="sec">
+    <div class="container">
+      <div class="contact-block">
+        <span class="sec-num reveal">05</span>
+        <h2 class="contact-big reveal">Let's Build<br/><em class="gtext">Something.</em></h2>
+        <p class="contact-sub reveal">Open to internships, collaborations, and entry-level roles.</p>
+        <a href="mailto:subarno.mallick.1@gmail.com" class="btn-main btn-xl reveal">
+          <span>Send an Email</span>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="contact-row reveal">
+          <a href="tel:+919163072741" class="clink glass">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            +91 9163072741
+          </a>
+          <a href="https://github.com/subarnomallick" target="_blank" class="clink glass">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/subarno-mallick-156a6731b/" target="_blank" class="clink glass">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner container">
+      <p class="foot-name">Subarno Mallick</p>
+      <p class="foot-copy">© 2024 · Crafted with precision &amp; passion</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
